@@ -2,7 +2,7 @@
 
 It might be, but it will not work in all situations! 
 
-**Example**
+## Example
 
 Assume we want to RTL the following document:
 
