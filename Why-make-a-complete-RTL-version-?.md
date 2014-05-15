@@ -10,7 +10,8 @@ Assume we want to RTL the following document:
 ```HTML
 <div>
     Title
-    <img width="40" src="http://upload.wikimedia.org/wikipedia/commons/6/6a/Light_bulb_icon_tips.svg">
+    <img width="40" 
+    src="http://upload.wikimedia.org/wikipedia/commons/6/6a/Light_bulb_icon_tips.svg">
     <hr>
     <br>
       Contents Contents Contents 
