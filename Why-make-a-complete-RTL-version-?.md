@@ -104,4 +104,4 @@ Which is an exact mirror of the original LTR version:
 
 ### Conclusion
 
-Unless you can figure out the computed style, the above approach will fail.
+Unless you can figure out the computed style, a subset of RTL overrides approach will fail.
