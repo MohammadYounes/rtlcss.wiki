@@ -76,7 +76,7 @@ You might say, why not to reset the `margin-right` declaration?
 ```CSS
 div hr {
     margin-left:40px;   
-    margin-right:0;
+    margin-right:0 /*or inherit*/;
 }
 ```
 [[jsfiddle](http://jsfiddle.net/LFJCg/2)]
