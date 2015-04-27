@@ -68,7 +68,7 @@ div hr {
 
 ![sample 2](https://cloud.githubusercontent.com/assets/4712046/2982788/9969faa4-dc19-11e3-8977-efbfbfc3fcba.png)
 
-As you may have noticed, the above solution does not address resetting the right margin value! Which may lead to inconsistencies in your RTL version. 
+As you may have noticed, the above solution does not address resetting the right margin value of the `hr` element! Which may lead to inconsistencies in your RTL version. 
 
 You might say, why not to reset the `margin-right` declaration?
 
