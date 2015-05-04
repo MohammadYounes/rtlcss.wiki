@@ -22,7 +22,7 @@ Clearly, this is not the intended result! and for a RTL only page, the markup ne
 
 Great! But what about bilingual sites, do we need to have separate markup to support both LTR and RTL languages ? 
 
-The answer is **No!** We simply reverse the classes, making the [same markup](http://jsfiddle.net/QN4Nb/) work for both. 
+The answer is **No!** We simply reverse the classes, making the [same markup](http://jsfiddle.net/QN4Nb/1) work for both. 
 
 
 By default [RTLCSS](https://github.com/MohammadYounes/rtlcss) will [auto rename](https://github.com/MohammadYounes/rtlcss#options-object) any selector having directional keywords but with no directional declarations, such as:
