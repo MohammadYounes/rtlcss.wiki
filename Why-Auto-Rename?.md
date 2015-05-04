@@ -4,7 +4,7 @@ For example, let's say we want to render a fragment that look like this: `< cont
 
 ![ltr](https://f.cloud.github.com/assets/4712046/2056521/2f1a720e-8adf-11e3-9124-8483bb87fe5d.png)
 
-[JSFiddle](http://jsfiddle.net/EyHHJ/)
+[JSFiddle](http://jsfiddle.net/EyHHJ/1)
 
 As you can see, the `ui icon left angle` was rendered to the **left** of the content, and `ui icon right angle` icon rendered to the **right**.
 
@@ -12,13 +12,13 @@ But if we set the document direction to `rtl` - *keeping the markup intact* - th
 
 [![rtl-samemarkup](https://f.cloud.github.com/assets/4712046/2056537/b34bcde8-8adf-11e3-9c8f-63becc144f44.png)](http://jsfiddle.net/2Zuct/)
 
-[JSFiddle](http://jsfiddle.net/768P8/)
+[JSFiddle](http://jsfiddle.net/768P8/1)
 
 Clearly, this is not the intended result! and for a RTL only page, the markup need to be reveresed, such as:
 
 ![rtl-reversedmarkup](https://f.cloud.github.com/assets/4712046/2056564/5d1d5f5c-8ae1-11e3-87cf-86359bad9c1f.png) 
 
-[JSFiddle](http://jsfiddle.net/ZjHeY/)
+[JSFiddle](http://jsfiddle.net/ZjHeY/1)
 
 Great! But what about bilingual sites, do we need to have separate markup to support both LTR and RTL languages ? 
 
