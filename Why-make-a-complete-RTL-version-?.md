@@ -105,3 +105,80 @@ Which is an exact mirror of the original LTR version:
 ### Conclusion
 
 Unless you can figure out the computed style, a subset of RTL overrides approach will fail.
+
+***
+
+### What about creating a combined CSS that prefixes rules with `html[dir="rtl"]`:
+
+Unfortunately, this method is error-prone, as it messes with rules specificity.
+
+Example CSS:
+```CSS
+body h1 {
+  border-style:dashed dotted solid double;
+  border-color:red green blue black;
+  border-width: 1px 2px 3px 4px;
+}
+div h1 {
+  border-color:green;
+}
+```
+
+The combined version:
+```CSS
+body h1 {
+  border-style: dashed dotted solid double;
+  border-color: red green blue black;
+  border-width: 1px 2px 3px 4px
+}
+div h1{
+  border-color: green
+}
+
+html[dir="rtl"] body h1 {
+  border-style: dashed double solid dotted;
+  border-color: red black blue green;
+  border-width: 1px 4px 3px 2px
+}
+```
+
+In the LTR version `div h1` has higher specificity, but in the RTL version, the specificity of `html[dir="rtl"] body h1` will be higher ([JSFiddle](http://jsfiddle.net/v57tubw3/)).
+
+
+You might say, What about moving all the directional declarations into a separate rule ?
+
+The same problem still exists!, let's make a slight change in the example CSS:
+
+```CSS
+body h1 {
+    border-style: dashed dotted solid double;
+    border-color: red green blue black;
+    border-width: 1px 2px 3px 4px
+}
+body h1:not(:last-child) {
+    border-color: green
+}
+```
+Then combine it with separate rules:
+```CSS
+body h1:not(:last-child) {
+    border-color: green
+}
+html[dir="ltr"] body h1 {
+    border-style: dashed dotted solid double;
+    border-color: red green blue black;
+    border-width: 1px 2px 3px 4px
+}
+html[dir="rtl"] body h1 {
+    border-style: dashed double solid dotted;
+    border-color: red black blue green;
+    border-width: 1px 4px 3px 2px
+}
+```
+
+In the original CSS `body h1:not(:last-child)` has higher specificity and should render the **h1** with **green** border, But in the combined version,  the specificity of  `html[dir="ltr"] body h1` will be higher. ([JSFiddle](http://jsfiddle.net/t60xkfgk/)).
+
+
+### Conclusion
+
+Unless you are sure adding the selector prefix will not mess up rules specificity, a combined approach will fail.
