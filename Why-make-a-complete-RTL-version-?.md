@@ -181,4 +181,6 @@ In the original CSS `body h1:not(:last-child)` has higher specificity and should
 
 ### Conclusion
 
-Unless you are sure adding the selector prefix will not mess up rules specificity, a combined approach will fail.
+The solution would be to prefix all other rules with `html[dir]` maintaining their order, since for rules with same specificity, last one wins ([JSFiddle](http://jsfiddle.net/MKY/vk4kydr4/)). 
+
+For me I think having a separate file is better, as this will bloat your CSS file in terms of size, where changing the direction usually means a different language that will not need both version to be available at the same time.
