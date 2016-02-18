@@ -337,5 +337,5 @@ Have a bug or a feature request? please feel free to [open a new issue](https://
 
 
 [PostCSS]: https://github.com/postcss/postcss
-[CLI documentaion]: https://github.com/MohammadYounes/rtlcss/docs/CLI.md
-[Writing an RTLCSS Plugin]: https://github.com/MohammadYounes/rtlcss/docs/writing-a-plugin.md
+[CLI documentaion]: https://github.com/MohammadYounes/rtlcss/blob/master/docs/CLI.md
+[Writing an RTLCSS Plugin]: https://github.com/MohammadYounes/rtlcss/blob/master/docs/writing-a-plugin.md
