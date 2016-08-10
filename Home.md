@@ -27,7 +27,7 @@ Have a bug or a feature request? please feel free to [open a new issue](https://
 
 ## Release Notes
 
-To view changes in recent versions, see the [CHANGELOG](CHANGELOG.md).
+To view changes in recent versions, see the [CHANGELOG](https://github.com/MohammadYounes/rtlcss/blob/master/CHANGELOG.md).
 
 ## Support RTLCSS Development
 
