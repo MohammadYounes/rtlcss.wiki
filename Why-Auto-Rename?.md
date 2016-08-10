@@ -25,7 +25,8 @@ Great! But what about bilingual sites, do we need to have separate markup to sup
 The answer is **No!** We simply reverse the classes, making the [same markup](http://jsfiddle.net/QN4Nb/2) work for both. 
 
 
-By default [RTLCSS](https://github.com/MohammadYounes/rtlcss) will [auto rename](https://github.com/MohammadYounes/rtlcss#options-object) any selector having directional keywords but with no directional declarations, such as:
+With [RTLCSS](http://rtlcss.com/) [auto rename](http://rtlcss.com/learn/usage-guide/options/) enabled, any selector having directional keywords but with no directional declarations, such as:
+
 ```CSS
 i.icon.angle.left:before { content: "\f104"; }
 i.icon.angle.right:before { content: "\f105"; }
@@ -35,5 +36,5 @@ Will be:
 i.icon.angle.right:before { content: "\f104"; }
 i.icon.angle.left:before { content: "\f105"; }
 ```
-> The [auto rename](https://github.com/MohammadYounes/rtlcss#options-object) option can be disabled globally or at selector level by using `/*rtl:ignore*/` directive.
+> The [auto rename](http://rtlcss.com/learn/usage-guide/options/) option can be enabled globally or at selector level by using [`/*rtl:rename*/`](http://rtlcss.com/learn/usage-guide/control-directives/#rename) directive.
 
